@@ -1,0 +1,42 @@
+/* Glowdiver page: the canvas is the whole game, centred on deep water. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #02060f;
+  color: #eaf6ff;
+  font-family: 'Trebuchet MS', Verdana, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+main {
+  text-align: center;
+  padding: 12px;
+}
+
+canvas {
+  display: block;
+  width: 1280px;
+  height: 720px;
+  max-width: 96vw;
+  max-height: calc(96vh - 48px);
+  background: #071f38;
+  border: 1px solid rgba(120, 190, 235, 0.35);
+  border-radius: 10px;
+  box-shadow: 0 0 60px rgba(20, 90, 160, 0.35);
+  cursor: crosshair;
+}
+
+.hint {
+  margin: 10px 0 0;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  color: #9fc4de;
+}
